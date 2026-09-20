@@ -1,0 +1,21 @@
+KROK DO SVETA AI — materiály ku cvičeniam
+Skillsy, 29. september 2026, Dunajská Streda
+
+Všetky materiály patria vymyslenej firme Zelený dvor s.r.o.
+(realizácia záhrad a závlahových systémov, šesť ľudí, Dunajská Streda).
+Firmy, osoby, ceny aj dokumenty sú vymyslené a slúžia len na cvičné účely.
+
+01-poznamky-z-obhliadky.txt        ChatGPT, cvičenie 2
+02-recenzie-zakaznikov.csv         ChatGPT, cvičenie 4
+03-uctenky-fotka.png               Gemini, cvičenie 2
+04-emailove-vlakno.txt             Gemini, cvičenie 4
+05-zmluva-o-dielo.docx             Microsoft Copilot, cvičenie 2
+06-zakazky-2026.xlsx               Microsoft Copilot, cvičenie 3
+07-obchodne-podmienky.pdf          NotebookLM, cvičenia 1 a 2
+08-ponuka-A-uctovne-centrum.pdf    NotebookLM, cvičenie 3
+09-ponuka-B-ekonom-servis.pdf      NotebookLM, cvičenie 3
+10-ponuka-C-ucto-online.pdf        NotebookLM, cvičenie 3
+11-podklad-pre-prezentaciu.txt     Gamma.app, cvičenie 2
+
+Cvičenia bez materiálu si účastník robí na vlastných podkladoch
+alebo priamo v nástroji.
